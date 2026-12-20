@@ -7,3 +7,42 @@
 @media(max-width:1050px){.site-header{gap:25px}.desktop-nav{gap:19px}.hero h1{font-size:clamp(65px,8vw,95px)}.tent-grid{grid-template-columns:repeat(3,1fr)}.tent-card{min-height:240px}.board-layout{grid-template-columns:minmax(0,1fr) 220px}.post-image{height:185px}}
 @media(max-width:760px){.topline{font-size:7px;padding-inline:16px}.site-header{height:72px;padding-inline:18px;gap:15px}.wordmark{font-size:28px}.wordmark-small{font-size:6px}.desktop-nav{display:none;position:absolute;top:71px;left:0;right:0;background:var(--forest);padding:12px 20px 20px;flex-direction:column;align-items:stretch;gap:0;border-bottom:4px solid var(--orange)}.desktop-nav.open{display:flex}.nav-link{height:auto;padding:13px 0;border-bottom:1px solid rgba(233,225,208,.15)}.nav-link.active:after{display:none}.header-cta{margin-left:auto;padding:10px 12px;font-size:10px}.menu-toggle{display:block}.shell{width:calc(100% - 32px)}.hero{margin-top:16px;grid-template-columns:1fr;min-height:0}.hero-copy{padding:30px 24px 24px}.hero h1{font-size:clamp(67px,15vw,94px);margin:42px 0 20px}.hero-description{font-size:14px}.hero-art{min-height:390px}.hero-bottomline{font-size:7px;padding:10px 12px}.hero-caption{padding-top:30px;gap:10px}.ticker{margin-top:22px}.ticker-track{font-size:15px}.section{padding-top:68px;padding-bottom:68px}.section-heading{align-items:flex-start;flex-direction:column}.section-heading h2{font-size:clamp(43px,11vw,62px)}.heading-aside{width:100%;border-left:0;border-top:1px solid var(--line);padding:16px 0 0}.heading-aside .button{width:auto}.board-toolbar{align-items:stretch;flex-direction:column}.search-wrap{min-width:0}.board-layout{grid-template-columns:1fr}.post-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.post-image{height:160px}.post-content{padding:12px}.post-content h3{font-size:21px}.post-content p{font-size:11px}.post-footer{font-size:8px}.board-rail{display:grid;grid-template-columns:1fr 1fr}.rail-note{padding:17px}.rail-note h3{font-size:29px}.rail-quote{padding:16px}.rail-quote p{font-size:19px}.tents-section{padding:68px 0}.tents-heading{gap:10px}.tents-aside{margin:0}.tent-grid{grid-template-columns:repeat(2,1fr)}.tent-card{min-height:220px;padding:14px}.tent-card h3{font-size:29px}.join-band{margin-top:55px;margin-bottom:60px;padding:25px 20px;flex-wrap:wrap}.join-symbol{font-size:35px;padding:8px}.join-band h2{font-size:34px}.join-band .button{margin-left:auto}.profile-section{grid-template-columns:1fr;gap:25px;padding-bottom:65px}.footer-inner{flex-wrap:wrap}.footer-inner>span{order:3;width:100%}}
 @media(max-width:460px){.topline span:last-child{display:none}.wordmark{font-size:25px}.header-cta{font-size:9px;padding:9px}.post-grid{grid-template-columns:1fr}.post-image{height:220px}.board-rail{grid-template-columns:1fr}.tent-grid{grid-template-columns:1fr 1fr}.tent-card{min-height:205px}.tent-card h3{font-size:25px}.form-grid{grid-template-columns:1fr}.hero-actions{width:100%}.hero-actions .button{font-size:11px;padding:12px 10px}.text-link{font-size:9px}.board-bottom{font-size:8px}.profile-card-main{align-items:flex-start}.profile-info{flex:1}}
+
+/* Skate-zine opening section: louder, looser and more tactile */
+.skate-hero{margin-top:22px;min-height:690px;grid-template-columns:.92fr 1.08fr;border:0;background:var(--orange);box-shadow:8px 8px 0 var(--earth)}
+.skate-hero .hero-copy{background:var(--orange);color:var(--earth);padding:clamp(34px,5vw,68px);overflow:hidden}
+.skate-hero .hero-kicker{color:rgba(41,37,31,.76);font-weight:700}
+.skate-hero .kicker-line{background:var(--earth);width:34px;height:3px}
+.skate-hero .kicker-issue{color:rgba(41,37,31,.62)}
+.skate-hero .hero-vertical-stamp{position:absolute;right:18px;top:125px;writing-mode:vertical-rl;transform:rotate(180deg);font:8px var(--mono);letter-spacing:1.5px;border-left:1px solid rgba(41,37,31,.45);padding-left:9px}
+.skate-hero h1{font-size:clamp(70px,8.5vw,124px);line-height:.78;letter-spacing:-2px;margin:58px 0 24px;text-shadow:3px 3px 0 rgba(233,225,208,.18)}
+.skate-hero h1 em{color:var(--canvas);font-style:normal;-webkit-text-stroke:1px var(--earth);text-shadow:3px 3px 0 var(--earth)}
+.skate-hero .hero-period{color:var(--canvas);text-shadow:3px 3px 0 var(--earth)}
+.skate-hero .hero-description{color:rgba(41,37,31,.83);font-weight:600;max-width:370px}
+.skate-hero .button-orange{background:var(--forest);color:var(--canvas);box-shadow:5px 5px 0 var(--earth)}
+.skate-hero .button-orange:hover{background:var(--moss)}
+.skate-hero .text-link{color:var(--earth);border-color:rgba(41,37,31,.55);font-weight:700}
+.skate-hero .text-link span{color:var(--canvas)}
+.skate-hero .hero-caption{color:rgba(41,37,31,.72);font-weight:700}
+.skate-hero .hero-art{min-height:690px;background:var(--earth);border-left:7px solid var(--earth)}
+.skate-hero .hero-image{background-image:url("https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1600&q=90");background-position:52% center;filter:saturate(.95) contrast(1.08)}
+.skate-hero .hero-image-shade{background:linear-gradient(0deg,rgba(18,24,19,.78),transparent 46%),linear-gradient(90deg,rgba(18,24,19,.1),transparent 65%)}
+.skate-hero .hero-photo-mark{position:absolute;left:25px;top:26px;color:var(--canvas);font:clamp(22px,3vw,42px)/.82 var(--display);letter-spacing:-.5px;transform:rotate(-5deg);text-shadow:3px 3px 0 var(--earth);z-index:1}
+.skate-hero .hero-image-label{font-weight:700}
+.skate-hero .hero-side-note{font-weight:700}
+.skate-hero .hero-sticker{left:auto;right:9%;top:17%;width:128px;height:128px;border:3px solid var(--earth);border-radius:50%;transform:rotate(12deg);box-shadow:5px 5px 0 var(--orange);background:var(--canvas);color:var(--earth)}
+.skate-hero .hero-sticker strong{font-size:27px}
+.skate-hero .hero-sticker i{color:var(--orange)}
+.skate-hero .hero-tape{position:absolute;bottom:17%;left:-20px;transform:rotate(-4deg);background:var(--orange);color:var(--earth);padding:9px 26px;font:10px var(--mono);font-weight:700;letter-spacing:1px;border:2px solid var(--earth);box-shadow:4px 4px 0 rgba(0,0,0,.25)}
+.skate-hero .hero-bottomline{background:var(--earth);color:var(--canvas);font-weight:700}
+.ticker{margin-top:35px;background:var(--canvas);color:var(--forest);border-block:3px solid var(--earth);transform:rotate(-1deg) scale(1.02)}
+.ticker b{color:var(--orange)}
+/* Give the rest of the site a little more skate-zine attitude */
+.section-index span{transform:rotate(-5deg)}
+.post-card{border:2px solid var(--earth);box-shadow:3px 3px 0 rgba(41,37,31,.12)}
+.post-card:hover{box-shadow:6px 7px 0 rgba(41,37,31,.18)}
+.grade-tag{border:1px solid var(--earth);box-shadow:2px 2px 0 var(--earth)}
+.tent-card{border:1px solid rgba(233,225,208,.25)}
+.tent-feature,.tent-paper,.tent-orange,.tent-green{border:1px solid var(--earth)}
+.tent-card:nth-child(2){transform:rotate(1deg)}.tent-card:nth-child(3){transform:rotate(-1deg)}.tent-card:nth-child(2):hover,.tent-card:nth-child(3):hover{transform:translateY(-6px) rotate(0)}
+@media(max-width:760px){.skate-hero{grid-template-columns:1fr;min-height:0;margin-top:16px;box-shadow:5px 5px 0 var(--earth)}.skate-hero .hero-copy{padding:30px 24px 25px}.skate-hero h1{font-size:clamp(68px,16vw,105px);margin:43px 0 22px}.skate-hero .hero-vertical-stamp{right:12px;top:105px;font-size:7px}.skate-hero .hero-art{min-height:430px;border-left:0;border-top:6px solid var(--earth)}.skate-hero .hero-sticker{width:105px;height:105px;right:8%;top:15%}.skate-hero .hero-tape{bottom:19%;font-size:8px}.skate-hero .hero-bottomline{font-size:7px}}
