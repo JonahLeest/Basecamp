@@ -260,7 +260,7 @@ body{padding-bottom:76px;background:var(--canvas)}
   --forest:#1D2B22;
   --moss:#405440;
   --earth:#35271F;
-  --orange:#A77B53;
+  --orange:#E5D9C3;
   --canvas:#E5D9C3;
   --muted:#A99B84;
   --line:rgba(229,217,195,.19);
@@ -271,8 +271,8 @@ body{background:#151D18;color:var(--canvas)}
 .wordmark-small{color:#B9B09B}
 .nav-link{color:rgba(229,217,195,.66)}
 .nav-link:hover,.nav-link.active{color:var(--canvas)}
-.button-orange{background:#A77B53;color:#171B16;box-shadow:4px 4px 0 #35271F}
-.button-orange:hover{background:#BE956C}
+.button-orange{background:#E5D9C3;color:#171B16;box-shadow:4px 4px 0 #35271F}
+.button-orange:hover{background:#D5C7AD}
 .button-dark{background:#35271F;color:var(--canvas);border:1px solid rgba(229,217,195,.16)}
 .board-section{color:var(--canvas)}
 .section-index,.feed-label,.post-meta,.rail-quote>span,.rail-quote small,.profile-topline,.profile-label{color:#A99B84}
@@ -299,13 +299,13 @@ body{background:#151D18;color:var(--canvas)}
 .rail-quote p{color:var(--canvas)}
 .board-bottom{border-color:rgba(229,217,195,.45);color:var(--canvas)}
 .tents-section{background:#1D2B22;color:var(--canvas)}
-.tent-feature{background:#A77B53;color:#171B16}
+.tent-feature{background:#E5D9C3;color:#171B16}
 .tent-paper{background:#35271F;color:var(--canvas)}
 .tent-orange{background:#6B4A32;color:var(--canvas)}
 .tent-green{background:#405440;color:var(--canvas)}
 .tent-outline{border-color:rgba(229,217,195,.35);color:var(--canvas)}
 .tent-card:nth-child(2),.tent-card:nth-child(3){border-color:rgba(229,217,195,.18)}
-.join-band{background:#A77B53;color:#171B16}
+.join-band{background:#E5D9C3;color:#171B16}
 .join-band h2 em{color:#35271F}
 .join-band p{color:rgba(23,27,22,.82)}
 .join-symbol{border-color:#171B16;color:#171B16}
@@ -315,10 +315,10 @@ body{background:#151D18;color:var(--canvas)}
 .profile-card{background:#26352A;border-color:var(--line)}
 .profile-avatar{background:#405440;color:var(--canvas);border-color:#171B16}
 .profile-info p{color:#C1B59F}
-.edit-profile{border-color:var(--line);color:#C49A70}
-.site-footer{background:#101611;color:var(--canvas);border-top-color:#A77B53}
+.edit-profile{border-color:var(--line);color:#E5D9C3}
+.site-footer{background:#101611;color:var(--canvas);border-top-color:#E5D9C3}
 .footer-inner>span,.footer-inner>a:last-child{color:rgba(229,217,195,.62)}
-.modal-card{background:#202A22;color:var(--canvas);border-color:#35271F;box-shadow:8px 8px 0 #A77B53}
+.modal-card{background:#202A22;color:var(--canvas);border-color:#35271F;box-shadow:8px 8px 0 #E5D9C3}
 .modal-top h2,.close-modal{color:var(--canvas)}
 .modal input:not([type=file]),.modal textarea,.modal select{background:#151D18;border-color:#53604F;color:var(--canvas)}
 .modal input::placeholder,.modal textarea::placeholder{color:#9D927F}
@@ -329,13 +329,30 @@ body{background:#151D18;color:var(--canvas)}
 .detail-close{color:var(--canvas)}
 .comment{color:var(--canvas);border-color:var(--line)}
 .comment-form input{background:#151D18;color:var(--canvas);border:1px solid var(--line)}
-.comment-form button{background:#A77B53;color:#171B16}
-.app-bottom-nav{background:#1D2B22;border-top-color:#A77B53}
+.comment-form button{background:#E5D9C3;color:#171B16}
+.app-bottom-nav{background:#1D2B22;border-top-color:#E5D9C3}
 .app-tab{color:rgba(229,217,195,.65)}
 .app-tab.active{color:var(--canvas)}
-.app-tab.active span{color:#C49A70}
+.app-tab.active span{color:#E5D9C3}
 @media(max-width:760px){
-  .desktop-nav{background:#1D2B22;border-bottom-color:#A77B53}
+  .desktop-nav{background:#1D2B22;border-bottom-color:#E5D9C3}
   .nav-link{border-bottom-color:rgba(229,217,195,.14)}
   .header-cta{box-shadow:3px 3px 0 #35271F}
 }
+
+
+/* Warm stone replaces leather as the sole highlight and accent */
+:root{--orange:#E5D9C3}
+.button-orange,.skate-hero .button-orange{background:#E5D9C3;color:#151D18;border-color:#E5D9C3}
+.button-orange:hover,.skate-hero .button-orange:hover{background:#D5C7AD;color:#151D18}
+.section-index span{background:#E5D9C3;color:#151D18}
+.grade-tag{background:#E5D9C3;color:#151D18}
+.rail-asterisk,.board-bottom a,.edit-profile{color:#E5D9C3}
+.tent-feature{background:#E5D9C3;color:#151D18}
+.join-band{background:#E5D9C3;color:#151D18}
+.join-band h2 em{color:#35271F}
+.join-symbol{border-color:#151D18;color:#151D18}
+.join-symbol span{color:#35271F}
+.site-footer{border-top-color:#E5D9C3}
+.app-bottom-nav{border-top-color:#E5D9C3}
+.app-tab.active span{color:#E5D9C3}
