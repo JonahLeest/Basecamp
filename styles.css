@@ -253,3 +253,89 @@ body{padding-bottom:76px;background:var(--canvas)}
 @media(min-width:761px){
  .app-bottom-nav{display:none}
 }
+
+
+/* MANC BASECAMP — DARK FOREST & WALNUT THEME */
+:root{
+  --forest:#1D2B22;
+  --moss:#405440;
+  --earth:#35271F;
+  --orange:#A77B53;
+  --canvas:#E5D9C3;
+  --muted:#A99B84;
+  --line:rgba(229,217,195,.19);
+}
+body{background:#151D18;color:var(--canvas)}
+.topline{background:#101611;color:var(--canvas)}
+.site-header{background:#1D2B22;color:var(--canvas);border-bottom-color:rgba(229,217,195,.16)}
+.wordmark-small{color:#B9B09B}
+.nav-link{color:rgba(229,217,195,.66)}
+.nav-link:hover,.nav-link.active{color:var(--canvas)}
+.button-orange{background:#A77B53;color:#171B16;box-shadow:4px 4px 0 #35271F}
+.button-orange:hover{background:#BE956C}
+.button-dark{background:#35271F;color:var(--canvas);border:1px solid rgba(229,217,195,.16)}
+.board-section{color:var(--canvas)}
+.section-index,.feed-label,.post-meta,.rail-quote>span,.rail-quote small,.profile-topline,.profile-label{color:#A99B84}
+.section-intro,.heading-aside p{color:#B9AD98}
+.board-toolbar{background:#151D18;border-color:var(--line)}
+.filter-tab{color:var(--canvas);border-color:var(--line)}
+.filter-tab.selected{background:#405440;color:var(--canvas);border-color:#405440}
+.search-wrap{border-color:rgba(229,217,195,.55)}
+.search-wrap input{color:var(--canvas)}
+.search-wrap input::placeholder{color:#9D927F}
+.post-card,.profile-card{background:#26352A;color:var(--canvas);border-color:rgba(229,217,195,.2)}
+.post-card{box-shadow:3px 3px 0 rgba(0,0,0,.2)}
+.post-card:hover{box-shadow:6px 7px 0 rgba(0,0,0,.28)}
+.post-image{background:#354638}
+.post-image-placeholder{background:linear-gradient(135deg,#405440,#1D2B22);color:var(--canvas)}
+.post-content h3,.profile-info h3{color:var(--canvas)}
+.post-content p,.profile-info p{color:#C1B59F}
+.post-meta{color:#A99B84}
+.post-footer{border-color:var(--line);color:var(--canvas)}
+.like-button{color:var(--canvas)}
+.empty-state{color:#B9AD98;border-color:var(--line)}
+.rail-note{background:#405440;color:var(--canvas)}
+.rail-quote{border-color:var(--line);color:var(--canvas)}
+.rail-quote p{color:var(--canvas)}
+.board-bottom{border-color:rgba(229,217,195,.45);color:var(--canvas)}
+.tents-section{background:#1D2B22;color:var(--canvas)}
+.tent-feature{background:#A77B53;color:#171B16}
+.tent-paper{background:#35271F;color:var(--canvas)}
+.tent-orange{background:#6B4A32;color:var(--canvas)}
+.tent-green{background:#405440;color:var(--canvas)}
+.tent-outline{border-color:rgba(229,217,195,.35);color:var(--canvas)}
+.tent-card:nth-child(2),.tent-card:nth-child(3){border-color:rgba(229,217,195,.18)}
+.join-band{background:#A77B53;color:#171B16}
+.join-band h2 em{color:#35271F}
+.join-band p{color:rgba(23,27,22,.82)}
+.join-symbol{border-color:#171B16;color:#171B16}
+.join-symbol span{color:var(--canvas)}
+.join-band .button-dark{background:#35271F;color:var(--canvas)}
+.profile-section{color:var(--canvas)}
+.profile-card{background:#26352A;border-color:var(--line)}
+.profile-avatar{background:#405440;color:var(--canvas);border-color:#171B16}
+.profile-info p{color:#C1B59F}
+.edit-profile{border-color:var(--line);color:#C49A70}
+.site-footer{background:#101611;color:var(--canvas);border-top-color:#A77B53}
+.footer-inner>span,.footer-inner>a:last-child{color:rgba(229,217,195,.62)}
+.modal-card{background:#202A22;color:var(--canvas);border-color:#35271F;box-shadow:8px 8px 0 #A77B53}
+.modal-top h2,.close-modal{color:var(--canvas)}
+.modal input:not([type=file]),.modal textarea,.modal select{background:#151D18;border-color:#53604F;color:var(--canvas)}
+.modal input::placeholder,.modal textarea::placeholder{color:#9D927F}
+.upload-box{border-color:#69735E;color:var(--canvas)}
+.upload-box small,.form-note{color:#B9AD98}
+.detail-body{color:var(--canvas)}
+.detail-body p{color:#C1B59F}
+.detail-close{color:var(--canvas)}
+.comment{color:var(--canvas);border-color:var(--line)}
+.comment-form input{background:#151D18;color:var(--canvas);border:1px solid var(--line)}
+.comment-form button{background:#A77B53;color:#171B16}
+.app-bottom-nav{background:#1D2B22;border-top-color:#A77B53}
+.app-tab{color:rgba(229,217,195,.65)}
+.app-tab.active{color:var(--canvas)}
+.app-tab.active span{color:#C49A70}
+@media(max-width:760px){
+  .desktop-nav{background:#1D2B22;border-bottom-color:#A77B53}
+  .nav-link{border-bottom-color:rgba(229,217,195,.14)}
+  .header-cta{box-shadow:3px 3px 0 #35271F}
+}
