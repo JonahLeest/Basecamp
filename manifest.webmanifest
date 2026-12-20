@@ -1,0 +1,15 @@
+{
+  "id": "/Basecamp/",
+  "name": "Basecamp — Climbing Community",
+  "short_name": "Basecamp",
+  "description": "A community feed for climbers to share projects, beta and climbing life.",
+  "start_url": "/Basecamp/",
+  "scope": "/Basecamp/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#E9E1D0",
+  "theme_color": "#28382D",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
