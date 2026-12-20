@@ -46,3 +46,148 @@
 .tent-feature,.tent-paper,.tent-orange,.tent-green{border:1px solid var(--earth)}
 .tent-card:nth-child(2){transform:rotate(1deg)}.tent-card:nth-child(3){transform:rotate(-1deg)}.tent-card:nth-child(2):hover,.tent-card:nth-child(3):hover{transform:translateY(-6px) rotate(0)}
 @media(max-width:760px){.skate-hero{grid-template-columns:1fr;min-height:0;margin-top:16px;box-shadow:5px 5px 0 var(--earth)}.skate-hero .hero-copy{padding:30px 24px 25px}.skate-hero h1{font-size:clamp(68px,16vw,105px);margin:43px 0 22px}.skate-hero .hero-vertical-stamp{right:12px;top:105px;font-size:7px}.skate-hero .hero-art{min-height:430px;border-left:0;border-top:6px solid var(--earth)}.skate-hero .hero-sticker{width:105px;height:105px;right:8%;top:15%}.skate-hero .hero-tape{bottom:19%;font-size:8px}.skate-hero .hero-bottomline{font-size:7px}}
+
+
+/* BASECAMP — full-bleed skate-zine cover redesign */
+.skate-hero{
+  display:block;
+  min-height: min(820px, calc(100svh - 120px));
+  height: min(820px, calc(100svh - 120px));
+  margin-top:22px;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:var(--earth);
+  border:3px solid var(--earth);
+  box-shadow:10px 10px 0 var(--orange);
+}
+.skate-hero .hero-art{
+  position:absolute;
+  inset:0;
+  min-height:0;
+  height:100%;
+  border:0;
+  z-index:-1;
+}
+.skate-hero .hero-image{
+  background-image:url("https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=2200&q=92");
+  background-position:center 43%;
+  filter:saturate(.72) contrast(1.16);
+  transform:scale(1.015);
+}
+.skate-hero .hero-image-shade{
+  background:
+    linear-gradient(90deg,rgba(18,25,19,.88) 0%,rgba(18,25,19,.68) 43%,rgba(18,25,19,.08) 78%),
+    linear-gradient(0deg,rgba(18,25,19,.75),transparent 38%);
+}
+.skate-hero .hero-copy{
+  width:min(780px,72%);
+  min-height:100%;
+  padding:clamp(35px,6vw,88px);
+  display:flex;
+  justify-content:center;
+  background:transparent;
+  color:var(--canvas);
+}
+.skate-hero .hero-kicker{color:var(--canvas);font-weight:700}
+.skate-hero .kicker-line{background:var(--orange)}
+.skate-hero .kicker-issue{color:rgba(233,225,208,.72)}
+.skate-hero .hero-vertical-stamp{
+  position:absolute;
+  top:34%;
+  right:22px;
+  writing-mode:vertical-rl;
+  transform:none;
+  color:var(--canvas);
+  border-left:2px solid var(--orange);
+  padding-left:10px;
+}
+.skate-hero h1{
+  max-width:760px;
+  margin:clamp(35px,5vw,70px) 0 25px;
+  font-size:clamp(90px,13.4vw,190px);
+  line-height:.72;
+  letter-spacing:-.055em;
+  color:var(--canvas);
+  text-shadow:5px 5px 0 rgba(41,37,31,.7);
+}
+.skate-hero h1 em{
+  color:var(--orange);
+  -webkit-text-stroke:0;
+  text-shadow:5px 5px 0 var(--earth);
+}
+.skate-hero .hero-period{color:var(--orange);text-shadow:5px 5px 0 var(--earth)}
+.skate-hero .hero-description{
+  max-width:390px;
+  color:rgba(233,225,208,.9);
+  font-size:clamp(14px,1.3vw,17px);
+  font-weight:600;
+  text-shadow:1px 2px 5px rgba(0,0,0,.4);
+}
+.skate-hero .button-orange{
+  background:var(--orange);
+  color:var(--earth);
+  border:2px solid var(--earth);
+  box-shadow:5px 5px 0 var(--canvas);
+}
+.skate-hero .button-orange:hover{background:var(--canvas);color:var(--earth)}
+.skate-hero .text-link{color:var(--canvas);border-color:var(--canvas)}
+.skate-hero .text-link span{color:var(--orange)}
+.skate-hero .hero-caption{color:rgba(233,225,208,.76)}
+.skate-hero .hero-photo-mark{
+  top:28px;left:auto;right:32px;
+  color:var(--canvas);
+  font-size:clamp(26px,4vw,54px);
+  text-align:right;
+  transform:rotate(4deg);
+  mix-blend-mode:screen;
+}
+.skate-hero .hero-sticker{
+  top:auto;right:9%;bottom:22%;
+  width:clamp(110px,13vw,166px);
+  height:clamp(110px,13vw,166px);
+  border-radius:0;
+  clip-path:polygon(50% 0%,61% 13%,77% 5%,82% 23%,99% 29%,90% 47%,100% 62%,82% 72%,82% 91%,62% 87%,50% 100%,37% 87%,18% 94%,17% 74%,0 63%,10% 47%,2% 29%,21% 23%,24% 5%,41% 13%);
+  background:var(--orange);
+  color:var(--earth);
+  border:0;
+  box-shadow:none;
+  transform:rotate(12deg);
+}
+.skate-hero .hero-sticker strong{font-size:clamp(24px,3vw,36px)}
+.skate-hero .hero-tape{
+  left:auto;right:4%;bottom:12%;
+  transform:rotate(4deg);
+  background:var(--canvas);
+  color:var(--earth);
+  border:2px solid var(--earth);
+}
+.skate-hero .hero-image-label{
+  left:clamp(24px,4vw,60px);
+  right:clamp(24px,4vw,60px);
+  bottom:24px;
+  font-weight:700;
+}
+.skate-hero .hero-bottomline{
+  position:absolute;
+  left:0;right:0;bottom:0;
+  background:var(--orange);
+  color:var(--earth);
+  padding:13px 22px;
+  font-weight:700;
+  z-index:3;
+}
+.ticker{margin-top:42px}
+@media(max-width:760px){
+  .skate-hero{height:auto;min-height:760px;margin-top:16px;box-shadow:5px 5px 0 var(--orange)}
+  .skate-hero .hero-art{position:absolute;inset:0;min-height:0}
+  .skate-hero .hero-image{background-position:58% center}
+  .skate-hero .hero-copy{width:100%;min-height:760px;padding:35px 24px 80px}
+  .skate-hero h1{font-size:clamp(86px,19vw,132px);margin:65px 0 25px}
+  .skate-hero .hero-vertical-stamp{right:12px;top:31%;font-size:7px}
+  .skate-hero .hero-photo-mark{top:18px;right:17px;font-size:25px}
+  .skate-hero .hero-sticker{width:105px;height:105px;right:8%;bottom:20%}
+  .skate-hero .hero-tape{right:4%;bottom:12%;font-size:8px}
+  .skate-hero .hero-image-label{display:none}
+  .skate-hero .hero-bottomline{font-size:7px;gap:12px}
+}
