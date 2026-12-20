@@ -1,29 +1,37 @@
-# Basecamp demo website
+# BASECAMP — The climbing community
 
-A responsive, front-end Basecamp community prototype.
+An independent, underground climbing community frontend built as a static website.
 
 ## Run locally
-Open `index.html` in a modern browser. For best results, serve the folder with a local static server.
+Open `index.html` in a browser, or serve this folder with any static file server.
 
-## Included
-- Responsive homepage and navigation
-- Boulder Board feed with search and status filters
-- Create a problem post with image upload
-- Post detail view with comments/replies
-- Like interactions
-- Tent category shortcuts
-- Editable local profile
-- Browser localStorage persistence
+## Sections
+- **Home** — community noticeboard, recent posts, trending discussions and upcoming sessions.
+- **Boulder Board** — searchable posts with category, grade, location and status filters.
+- **Tents** — climbing partner and group listings with style, location and availability filters.
+- **Profile** — editable local climber profile, activity and mock stats.
+- **Share a Problem** — publish a post with category, title, description, location, grade and optional image.
 
-## Important limitations
-This is a front-end demo. Data is saved only in the current browser on the current device. It does not include real user accounts, shared multi-user data, server-side image storage, moderation, or a production database. Those require a backend and deployment configuration.
+## Frontend interactions
+- Client-side section navigation with hash URLs.
+- Create posts and partner listings.
+- Like/appreciate posts.
+- Open post details, add comments and mark problems solved/reopen them.
+- Filter and search the board and Tents.
+- Edit the local profile.
+- Optional image upload and preview, stored as a browser data URL.
+- Demo data persists in browser localStorage.
 
+## Technical notes
+- Static HTML, CSS and vanilla JavaScript.
+- No backend, database, authentication or external API calls.
+- Designed for static hosting such as GitHub Pages.
+- Google Fonts and Unsplash images are loaded remotely; the site itself has no runtime API dependency.
+- Demo content is local to the browser/device and is not shared with other visitors.
 
-## Official Basecamp colour palette
-- Forest Green — `#28382D` (primary backgrounds)
-- Moss Green — `#526747` (secondary elements)
-- Earth Brown — `#29251F` (typography and borders)
-- Burnt Orange — `#C46A32` (accents and buttons)
-- Vintage Canvas — `#E9E1D0` (main backgrounds)
-
-This palette is the approved brand palette for future Basecamp design work.
+## Official colour palette
+- Forest Green — `#28382D`
+- Moss Green — `#526747`
+- Earth Brown — `#29251F`
+- Burnt Orange — `#C46A32`
+- Vintage Canvas — `#E9E1D0`
