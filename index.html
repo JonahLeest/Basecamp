@@ -5,144 +5,106 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#28382d">
   <title>Basecamp — Climbing community</title>
-  <meta name="description" content="Share problems, exchange beta and talk climbing.">
+  <meta name="description" content="A place for climbers to share problems, trade beta and talk climbing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="top-rule"></div>
+  <div class="topline"><span>INDEPENDENT CLIMBING COMMUNITY</span><span>ISSUE 001&nbsp; / &nbsp;ALWAYS IN SEASON</span></div>
   <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Basecamp home">BASE<span>CAMP</span><i>.</i></a>
+    <a class="wordmark" href="#home" aria-label="Basecamp home"><span class="wordmark-small">THE CLIMBING COMMUNITY</span>BASECAMP<span class="wordmark-period">.</span></a>
     <nav class="desktop-nav" aria-label="Main navigation">
       <a class="nav-link active" href="#home">Home</a>
       <a class="nav-link" href="#board">Boulder board</a>
       <a class="nav-link" href="#tents">Tents</a>
       <a class="nav-link" href="#profile">Profile</a>
     </nav>
-    <button class="button button-red header-cta" data-open-compose>+ New problem</button>
+    <button class="button button-orange header-cta" data-open-compose>＋ Share a problem</button>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
   </header>
 
   <main id="home">
     <section class="hero shell">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> A CLIMBING COMMUNITY · EST. FOR THE CRAG</div>
-        <h1>STUCK ON A<br><em>PROBLEM?</em></h1>
-        <div class="hero-stamp">ASK THE CRAG<span>↗</span></div>
-        <p class="hero-description">Share the project. Trade beta. Figure it out together. Basecamp is where climbers get into the details.</p>
+        <div class="hero-kicker"><span class="kicker-line"></span> A PLACE TO TALK CLIMBING <span class="kicker-issue">VOL. 01 — COMMUNITY</span></div>
+        <h1>GOOD<br>CLIMBING.<br><em>BETTER</em><br>COMPANY<span class="hero-period">.</span></h1>
+        <p class="hero-description">The projects, the people, the tiny beta details. A place to share what you're working on and figure it out together.</p>
         <div class="hero-actions">
-          <a class="button button-red" href="#board">Explore the board <b>↗</b></a>
-          <a class="button button-outline" href="#tents">Find your tent</a>
+          <a class="button button-orange" href="#board">Explore the board <b>↗</b></a>
+          <a class="text-link" href="#tents">Find your corner <span>↘</span></a>
         </div>
-        <div class="hero-footnote"><span>01 / COMMUNITY</span><span>NO SEND REQUIRED.</span></div>
+        <div class="hero-caption"><span>NO GATEKEEPING.</span><span>NO SEND REQUIRED.</span><span>JUST CLIMBERS.</span></div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-photo photo-wall" role="img" aria-label="Indoor bouldering wall with colourful climbing holds"></div>
-        <div class="photo-index"><span>FIELD NOTES / 001</span><span>BOULDERING</span></div>
-        <div class="grade-badge">V4</div>
-        <div class="vertical-note">SHARE YOUR PROJECT · FIND YOUR BETA</div>
+      <div class="hero-art">
+        <div class="hero-image" role="img" aria-label="Climber working a bouldering wall"></div>
+        <div class="hero-image-shade"></div>
+        <div class="hero-image-label"><span>FIELD STUDY / 001</span><span>THE WALL IS THE MEETING PLACE</span></div>
+        <div class="hero-side-note">SHARE THE PROJECT · TRADE THE BETA</div>
+        <div class="hero-sticker"><span>STAY</span><strong>CURIOUS</strong><i>✳</i></div>
       </div>
+      <div class="hero-bottomline"><span>FOR THE PEOPLE WHO STAY FOR ONE MORE GO.</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section class="ticker" aria-label="Basecamp motto">
-      <div class="ticker-track">CLIMB TOGETHER <b>✳</b> SHARE YOUR BETA <b>✳</b> STAY FOR THE COMMUNITY <b>✳</b> CLIMB TOGETHER <b>✳</b> SHARE YOUR BETA <b>✳</b> STAY FOR THE COMMUNITY <b>✳</b></div>
-    </section>
+    <div class="ticker" aria-label="Basecamp motto"><div class="ticker-track">CLIMB TOGETHER <b>✳</b> SHARE YOUR BETA <b>✳</b> STAY FOR THE COMMUNITY <b>✳</b> CLIMB TOGETHER <b>✳</b> SHARE YOUR BETA <b>✳</b> STAY FOR THE COMMUNITY <b>✳</b></div></div>
 
     <section class="section shell board-section" id="board">
       <div class="section-heading">
         <div>
-          <div class="eyebrow dark-eyebrow">THE COMMUNITY'S CRASH PAD / 01</div>
-          <h2>THE BOULDER <span>BOARD.</span></h2>
-          <p class="section-intro">Real problems. Real beta. Better sessions.</p>
+          <div class="section-index"><span>01</span> THE COMMUNITY NOTICEBOARD</div>
+          <h2>WHAT'S<br><em>ON THE WALL?</em></h2>
+          <p class="section-intro">Fresh projects, honest questions and beta worth sharing.</p>
         </div>
-        <button class="button button-dark" data-open-compose>Post a problem <b>↗</b></button>
+        <div class="heading-aside"><span class="aside-mark">BC / 01</span><p>Every problem has a story.<br>Every climber has something to add.</p><button class="button button-dark" data-open-compose>Post a problem <b>↗</b></button></div>
       </div>
       <div class="board-toolbar">
         <div class="filter-tabs" role="group" aria-label="Filter problems">
-          <button class="filter-tab selected" data-filter="all">All problems</button>
+          <button class="filter-tab selected" data-filter="all">Everything</button>
           <button class="filter-tab" data-filter="unsolved">Needs beta</button>
-          <button class="filter-tab" data-filter="solved">Solved</button>
+          <button class="filter-tab" data-filter="solved">Figured out</button>
         </div>
-        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search problems, gyms, grades…"></label>
+        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Find a problem, gym or grade…"></label>
       </div>
-      <div class="post-grid" id="post-grid" aria-live="polite"></div>
-      <div class="board-bottom"><span>GOOD BETA IS MEANT TO BE SHARED.</span><a href="#board">BACK TO THE TOP ↑</a></div>
+      <div class="board-layout">
+        <div class="board-feed"><div class="feed-label"><span>FROM THE COMMUNITY</span><span>OPEN DISCUSSIONS ↘</span></div><div class="post-grid" id="post-grid" aria-live="polite"></div></div>
+        <aside class="board-rail">
+          <div class="rail-note"><span class="rail-kicker">A SMALL REMINDER / 001</span><div class="rail-asterisk">✳</div><h3>GOOD BETA<br>IS SHARED.</h3><p>Got a sequence that finally clicked? A question you can't crack? Bring it to the board.</p><button class="rail-link" data-open-compose>ADD YOUR VOICE ↗</button></div>
+          <div class="rail-quote"><span>THE BASECAMP WAY</span><p>“A good session is better when you can talk about it afterwards.”</p><div class="quote-rule"></div><small>CLIMB HARD. BE KIND.</small></div>
+        </aside>
+      </div>
+      <div class="board-bottom"><span>GOOD BETA IS MEANT TO BE SHARED.</span><a href="#home">BACK TO THE TOP ↑</a></div>
     </section>
 
     <section class="tents-section" id="tents">
       <div class="shell">
         <div class="section-heading tents-heading">
-          <div>
-            <div class="eyebrow">PICK A PLACE · STAY A WHILE / 02</div>
-            <h2>FIND YOUR <span>TENT.</span></h2>
-            <p class="section-intro">Different corners of climbing. One camp.</p>
-          </div>
-          <p class="tents-aside">Got a question, a hot take or a gear obsession? There's room for it here.</p>
+          <div><div class="section-index light-index"><span>02</span> FIND YOUR PEOPLE</div><h2>CHOOSE YOUR<br><em>TENT.</em></h2><p class="section-intro">Different corners of climbing. One camp.</p></div>
+          <p class="tents-aside">Gear debates, training ideas, skin care, stories from the crag. Pull up a chair — there's room for all of it.</p>
         </div>
         <div class="tent-grid" id="tent-grid">
-          <a class="tent-card tent-blue" href="#board" data-tent="Boulder Board"><span class="tent-number">01 / THE MAIN EVENT</span><div class="tent-icon">↗</div><h3>BOULDER<br>BOARD</h3><p>Projects, beta and problem-solving.</p><span class="tent-enter">ENTER TENT ↗</span></a>
+          <a class="tent-card tent-feature" href="#board" data-tent="Boulder Board"><span class="tent-number">01 / THE MAIN EVENT</span><div class="tent-icon">↗</div><h3>BOULDER<br>BOARD</h3><p>Projects, beta and problem-solving.</p><span class="tent-enter">ENTER TENT ↗</span></a>
           <a class="tent-card tent-paper" href="#board" data-tent="Shoes"><span class="tent-number">02 / GEAR TALK</span><div class="tent-icon">⌁</div><h3>SHOES.</h3><p>Rubber, fit, reviews and recommendations.</p><span class="tent-enter">ENTER TENT ↗</span></a>
-          <a class="tent-card tent-red" href="#board" data-tent="Chalk"><span class="tent-number">03 / SMALL DETAILS</span><div class="tent-icon">✳</div><h3>CHALK.</h3><p>Skin, brushes, chalk and everything between.</p><span class="tent-enter">ENTER TENT ↗</span></a>
-          <a class="tent-card tent-dark" href="#board" data-tent="Training"><span class="tent-number">04 / GETTING BETTER</span><div class="tent-icon">↗</div><h3>TRAINING.</h3><p>Strength, movement and progression.</p><span class="tent-enter">ENTER TENT ↗</span></a>
+          <a class="tent-card tent-orange" href="#board" data-tent="Chalk"><span class="tent-number">03 / SMALL DETAILS</span><div class="tent-icon">✳</div><h3>CHALK.</h3><p>Skin, brushes, chalk and everything between.</p><span class="tent-enter">ENTER TENT ↗</span></a>
+          <a class="tent-card tent-green" href="#board" data-tent="Training"><span class="tent-number">04 / GETTING BETTER</span><div class="tent-icon">↗</div><h3>TRAINING.</h3><p>Strength, movement and progression.</p><span class="tent-enter">ENTER TENT ↗</span></a>
           <a class="tent-card tent-outline" href="#board" data-tent="Community"><span class="tent-number">05 / AROUND THE CRAG</span><div class="tent-icon">✳</div><h3>COMMUNITY.</h3><p>Stories, questions and climbing life.</p><span class="tent-enter">ENTER TENT ↗</span></a>
         </div>
       </div>
     </section>
 
-    <section class="join-band shell">
-      <div class="join-mark">BC<span>✳</span></div>
-      <div><div class="eyebrow">NO GATEKEEPING. JUST GOOD BETA.</div><h2>THE CRAG IS<br><em>BETTER TOGETHER.</em></h2></div>
-      <button class="button button-red" data-open-compose>Bring a problem <b>↗</b></button>
-    </section>
+    <section class="join-band shell"><div class="join-symbol">B<span>C</span><i>✳</i></div><div class="join-copy"><div class="section-index light-index"><span>03</span> THIS IS YOUR INVITATION</div><h2>BRING YOUR<br><em>WHOLE CLIMBING SELF.</em></h2><p>Big sends, tiny wins, projects that take forever. It all belongs here.</p></div><button class="button button-dark" data-open-compose>Join the conversation <b>↗</b></button></section>
 
     <section class="profile-section shell" id="profile">
-      <div class="profile-copy">
-        <div class="eyebrow dark-eyebrow">YOUR CORNER OF CAMP / 03</div>
-        <h2>MAKE YOURSELF<br><span>AT HOME.</span></h2>
-        <p class="section-intro">Build a profile, keep track of the problems you've shared and get involved in the conversations.</p>
-      </div>
-      <div class="profile-card">
-        <div class="profile-avatar">BC</div>
-        <div class="profile-info"><span class="eyebrow dark-eyebrow">LOCAL CLIMBER</span><h3 id="profile-name">CRAG REGULAR</h3><p id="profile-bio">Here for the beta and the people.</p></div>
-        <button class="edit-profile" id="edit-profile">EDIT PROFILE ↗</button>
-      </div>
+      <div class="profile-copy"><div class="section-index"><span>04</span> YOUR CORNER OF CAMP</div><h2>MAKE YOURSELF<br><em>AT HOME.</em></h2><p class="section-intro">A little space for your climbing identity. Keep track of what you've shared and the conversations you've joined.</p></div>
+      <div class="profile-card"><div class="profile-topline"><span>BASECAMP MEMBER CARD</span><span>NO. 001</span></div><div class="profile-card-main"><div class="profile-avatar">BC</div><div class="profile-info"><span class="profile-label">LOCAL CLIMBER</span><h3 id="profile-name">CRAG REGULAR</h3><p id="profile-bio">Here for the beta and the people.</p></div></div><button class="edit-profile" id="edit-profile">EDIT YOUR PROFILE ↗</button></div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell footer-inner"><a class="wordmark footer-wordmark" href="#home">BASE<span>CAMP</span><i>.</i></a><span>BUILT FOR CLIMBERS, NOT SCROLLING.</span><a href="#home">BACK TO BASE ↑</a></div>
-  </footer>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="wordmark footer-wordmark" href="#home">BASECAMP<span class="wordmark-period">.</span></a><span>BUILT FOR CLIMBERS, NOT SCROLLING.</span><a href="#home">BACK TO BASE ↑</a></div></footer>
 
-  <dialog id="compose-dialog" class="modal">
-    <form id="compose-form" method="dialog" class="modal-card">
-      <div class="modal-top"><div><div class="eyebrow dark-eyebrow">ADD TO THE BOARD</div><h2>POST A <span>PROBLEM.</span></h2></div><button type="button" class="close-modal" data-close>×</button></div>
-      <label class="upload-box" for="post-image"><span class="upload-symbol">＋</span><strong>ADD A PHOTO</strong><small>Choose a photo of the problem</small><input id="post-image" type="file" accept="image/*"></label>
-      <div class="form-grid">
-        <label>PROBLEM TITLE<input id="post-title" required maxlength="70" placeholder="The one in the corner…"></label>
-        <label>GRADE<input id="post-grade" placeholder="V4 / 6B+"></label>
-        <label>CLIMBING GYM<input id="post-gym" placeholder="Gym or crag"></label>
-        <label>TENT<select id="post-tent"><option>Boulder Board</option><option>Shoes</option><option>Chalk</option><option>Training</option><option>Community</option></select></label>
-      </div>
-      <label class="full-label">WHAT'S THE STORY?<textarea id="post-description" rows="3" placeholder="Where are you stuck? What have you tried?"></textarea></label>
-      <button class="button button-red submit-post" type="submit">PUBLISH PROBLEM ↗</button>
-      <p class="form-note">Demo mode: posts are saved in this browser on this device.</p>
-    </form>
-  </dialog>
-
-  <dialog id="profile-dialog" class="modal">
-    <form id="profile-form" method="dialog" class="modal-card compact-modal">
-      <div class="modal-top"><div><div class="eyebrow dark-eyebrow">YOUR PROFILE</div><h2>YOUR <span>DETAILS.</span></h2></div><button type="button" class="close-modal" data-close>×</button></div>
-      <label class="full-label">DISPLAY NAME<input id="edit-name" maxlength="30" placeholder="Your climbing name"></label>
-      <label class="full-label">BIO<textarea id="edit-bio" rows="3" maxlength="140" placeholder="A little about you…"></textarea></label>
-      <button class="button button-red submit-post" type="submit">SAVE PROFILE ↗</button>
-    </form>
-  </dialog>
-
-  <dialog id="detail-dialog" class="modal">
-    <div class="modal-card detail-modal"><button type="button" class="close-modal detail-close" data-close>×</button><div id="detail-content"></div></div>
-  </dialog>
+  <dialog id="compose-dialog" class="modal"><form id="compose-form" method="dialog" class="modal-card"><div class="modal-top"><div><div class="eyebrow dark-eyebrow">ADD TO THE BOARD</div><h2>POST A <em>PROBLEM.</em></h2></div><button type="button" class="close-modal" data-close>×</button></div><label class="upload-box" for="post-image"><span class="upload-symbol">＋</span><strong>ADD A PHOTO</strong><small>Choose a photo of the problem</small><input id="post-image" type="file" accept="image/*"></label><div class="form-grid"><label>PROBLEM TITLE<input id="post-title" required maxlength="70" placeholder="The one in the corner…"></label><label>GRADE<input id="post-grade" placeholder="V4 / 6B+"></label><label>CLIMBING GYM<input id="post-gym" placeholder="Gym or crag"></label><label>TENT<select id="post-tent"><option>Boulder Board</option><option>Shoes</option><option>Chalk</option><option>Training</option><option>Community</option></select></label></div><label class="full-label">WHAT'S THE STORY?<textarea id="post-description" rows="3" placeholder="Where are you stuck? What have you tried?"></textarea></label><button class="button button-orange submit-post" type="submit">PUBLISH PROBLEM ↗</button><p class="form-note">Demo mode: posts are saved in this browser on this device.</p></form></dialog>
+  <dialog id="profile-dialog" class="modal"><form id="profile-form" method="dialog" class="modal-card compact-modal"><div class="modal-top"><div><div class="eyebrow dark-eyebrow">YOUR PROFILE</div><h2>YOUR <em>DETAILS.</em></h2></div><button type="button" class="close-modal" data-close>×</button></div><label class="full-label">DISPLAY NAME<input id="edit-name" maxlength="30" placeholder="Your climbing name"></label><label class="full-label">BIO<textarea id="edit-bio" rows="3" maxlength="140" placeholder="A little about you…"></textarea></label><button class="button button-orange submit-post" type="submit">SAVE PROFILE ↗</button></form></dialog>
+  <dialog id="detail-dialog" class="modal"><div class="modal-card detail-modal"><button type="button" class="close-modal detail-close" data-close>×</button><div id="detail-content"></div></div></dialog>
   <script src="app.js"></script>
 </body>
 </html>
