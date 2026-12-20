@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">\n  <meta name="apple-mobile-web-app-capable" content="yes">\n  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n  <meta name="apple-mobile-web-app-title" content="Basecamp">\n  <link rel="icon" href="icon.svg" type="image/svg+xml">\n  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="topline"><span>INDEPENDENT CLIMBING COMMUNITY</span><span>ISSUE 001&nbsp; / &nbsp;ALWAYS IN SEASON</span></div>
@@ -103,11 +103,11 @@
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><a class="wordmark footer-wordmark" href="#home">BASECAMP<span class="wordmark-period">.</span></a><span>BUILT FOR CLIMBERS, NOT SCROLLING.</span><a href="#home">BACK TO BASE ↑</a></div></footer>
+  <nav class="app-bottom-nav" aria-label="App navigation">\n    <a class="app-tab active" href="#board"><span>⌂</span><small>FEED</small></a>\n    <a class="app-tab" href="#board"><span>＋</span><small>POST</small></a>\n    <a class="app-tab" href="#tents"><span>⌁</span><small>TENTS</small></a>\n    <a class="app-tab" href="#profile"><span>◉</span><small>YOU</small></a>\n  </nav>\n  <footer class="site-footer"><div class="shell footer-inner"><a class="wordmark footer-wordmark" href="#home">BASECAMP<span class="wordmark-period">.</span></a><span>BUILT FOR CLIMBERS, NOT SCROLLING.</span><a href="#home">BACK TO BASE ↑</a></div></footer>
 
   <dialog id="compose-dialog" class="modal"><form id="compose-form" method="dialog" class="modal-card"><div class="modal-top"><div><div class="eyebrow dark-eyebrow">ADD TO THE BOARD</div><h2>POST A <em>PROBLEM.</em></h2></div><button type="button" class="close-modal" data-close>×</button></div><label class="upload-box" for="post-image"><span class="upload-symbol">＋</span><strong>ADD A PHOTO</strong><small>Choose a photo of the problem</small><input id="post-image" type="file" accept="image/*"></label><div class="form-grid"><label>PROBLEM TITLE<input id="post-title" required maxlength="70" placeholder="The one in the corner…"></label><label>GRADE<input id="post-grade" placeholder="V4 / 6B+"></label><label>CLIMBING GYM<input id="post-gym" placeholder="Gym or crag"></label><label>TENT<select id="post-tent"><option>Boulder Board</option><option>Shoes</option><option>Chalk</option><option>Training</option><option>Community</option></select></label></div><label class="full-label">WHAT'S THE STORY?<textarea id="post-description" rows="3" placeholder="Where are you stuck? What have you tried?"></textarea></label><button class="button button-orange submit-post" type="submit">PUBLISH PROBLEM ↗</button><p class="form-note">Demo mode: posts are saved in this browser on this device.</p></form></dialog>
   <dialog id="profile-dialog" class="modal"><form id="profile-form" method="dialog" class="modal-card compact-modal"><div class="modal-top"><div><div class="eyebrow dark-eyebrow">YOUR PROFILE</div><h2>YOUR <em>DETAILS.</em></h2></div><button type="button" class="close-modal" data-close>×</button></div><label class="full-label">DISPLAY NAME<input id="edit-name" maxlength="30" placeholder="Your climbing name"></label><label class="full-label">BIO<textarea id="edit-bio" rows="3" maxlength="140" placeholder="A little about you…"></textarea></label><button class="button button-orange submit-post" type="submit">SAVE PROFILE ↗</button></form></dialog>
   <dialog id="detail-dialog" class="modal"><div class="modal-card detail-modal"><button type="button" class="close-modal detail-close" data-close>×</button><div id="detail-content"></div></div></dialog>
-  <script src="app.js"></script>
+  <script src="app.js"></script>\n  <script>if ("serviceWorker" in navigator && location.protocol.startsWith("http")) { window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {})); }</script>
 </body>
 </html>
