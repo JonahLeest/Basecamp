@@ -356,3 +356,176 @@ body{background:#151D18;color:var(--canvas)}
 .site-footer{border-top-color:#E5D9C3}
 .app-bottom-nav{border-top-color:#E5D9C3}
 .app-tab.active span{color:#E5D9C3}
+
+
+/* MANC — underground climbing scene / DIY zine layer */
+:root{
+  --scene-ink:#0D140F;
+  --scene-green:#1D2B22;
+  --scene-panel:#26352A;
+  --scene-stone:#E5D9C3;
+}
+body{
+  background-color:#151D18;
+  background-image:
+    radial-gradient(ellipse at 18% 8%,rgba(82,103,71,.13),transparent 38%),
+    repeating-linear-gradient(0deg,rgba(229,217,195,.018) 0,rgba(229,217,195,.018) 1px,transparent 1px,transparent 4px);
+}
+.site-header{
+  border-bottom:2px solid var(--scene-stone);
+  box-shadow:0 5px 0 rgba(0,0,0,.18);
+}
+.site-header .wordmark{
+  letter-spacing:-1.8px;
+  transform:rotate(-1deg);
+  text-shadow:2px 2px 0 rgba(0,0,0,.28);
+}
+.site-header .wordmark-period{color:var(--scene-stone)}
+.nav-link{
+  text-transform:uppercase;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1.2px;
+}
+.nav-link.active{ text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:7px; }
+.header-cta{
+  border:2px solid var(--scene-stone);
+  text-transform:uppercase;
+  letter-spacing:.8px;
+  box-shadow:4px 4px 0 #0D140F;
+}
+.board-section>.section-heading h2{
+  text-shadow:3px 3px 0 rgba(0,0,0,.3);
+  letter-spacing:-2px;
+}
+.section-index{
+  font-family:var(--mono);
+  letter-spacing:1.8px;
+}
+.section-index span{
+  display:inline-grid;
+  place-items:center;
+  min-width:27px;
+  min-height:27px;
+  transform:rotate(-7deg);
+  border:1px solid #0D140F;
+}
+.board-toolbar{
+  border-top:1px dashed rgba(229,217,195,.42);
+  border-bottom:1px dashed rgba(229,217,195,.42);
+}
+.filter-tab{
+  border:1px solid rgba(229,217,195,.45);
+  border-radius:0;
+  text-transform:uppercase;
+  font-family:var(--mono);
+  font-size:9px;
+  letter-spacing:.7px;
+}
+.filter-tab.selected{
+  box-shadow:3px 3px 0 #0D140F;
+}
+.post-card{
+  border:1px solid rgba(229,217,195,.42);
+  border-radius:0;
+  position:relative;
+  box-shadow:4px 4px 0 #0D140F;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.post-card:nth-child(odd){transform:rotate(-.35deg)}
+.post-card:nth-child(even){transform:rotate(.3deg)}
+.post-card:hover{
+  transform:translate(-2px,-3px) rotate(0);
+  box-shadow:7px 8px 0 #0D140F;
+}
+.post-content h3{
+  font-family:var(--display);
+  text-transform:uppercase;
+  letter-spacing:-.4px;
+}
+.post-meta,.feed-label,.post-footer{
+  font-family:var(--mono);
+  text-transform:uppercase;
+  letter-spacing:.8px;
+}
+.feed-label{
+  padding:0 0 11px;
+  border-bottom:2px solid var(--scene-stone);
+}
+.rail-note{
+  border:2px solid var(--scene-stone);
+  border-radius:0;
+  box-shadow:5px 5px 0 #0D140F;
+  transform:rotate(1deg);
+}
+.rail-kicker,.rail-link,.rail-quote>span,.rail-quote small{
+  font-family:var(--mono);
+  letter-spacing:1px;
+}
+.rail-quote{
+  border:1px dashed rgba(229,217,195,.55);
+  padding:20px;
+}
+.tents-section{
+  border-top:2px solid var(--scene-stone);
+  border-bottom:2px solid var(--scene-stone);
+}
+.tent-card{
+  border-radius:0;
+  border-width:2px;
+  box-shadow:5px 5px 0 #0D140F;
+}
+.tent-card h3{
+  font-family:var(--display);
+  letter-spacing:-1px;
+}
+.tent-number,.tent-enter{
+  font-family:var(--mono);
+  letter-spacing:1px;
+}
+.tent-card:nth-child(odd){transform:rotate(-.5deg)}
+.tent-card:nth-child(even){transform:rotate(.5deg)}
+.tent-card:hover{transform:translateY(-5px) rotate(0)}
+.join-band{
+  border:2px solid #0D140F;
+  box-shadow:7px 7px 0 #0D140F;
+}
+.join-band h2{letter-spacing:-2px}
+.profile-card{
+  border:2px solid rgba(229,217,195,.55);
+  border-radius:0;
+  box-shadow:6px 6px 0 #0D140F;
+}
+.profile-topline,.profile-label,.edit-profile{
+  font-family:var(--mono);
+  letter-spacing:1px;
+}
+.site-footer{
+  border-top:2px solid var(--scene-stone);
+}
+.site-footer .wordmark{transform:rotate(-1deg)}
+.modal-card{
+  border-radius:0;
+  border:2px solid var(--scene-stone);
+  box-shadow:8px 8px 0 #0D140F;
+}
+.button,.button-orange,.button-dark{
+  border-radius:0;
+  text-transform:uppercase;
+  letter-spacing:.6px;
+  font-weight:800;
+}
+@media(max-width:760px){
+  .site-header{box-shadow:0 4px 0 rgba(0,0,0,.2)}
+  .board-section .section-heading h2{
+    text-shadow:2px 2px 0 rgba(0,0,0,.35);
+  }
+  .post-card:nth-child(odd){transform:rotate(-.25deg)}
+  .post-card:nth-child(even){transform:rotate(.25deg)}
+  .app-bottom-nav{
+    border-top:2px solid var(--scene-stone);
+    box-shadow:0 -5px 0 rgba(0,0,0,.2);
+  }
+  .tent-card:nth-child(odd),.tent-card:nth-child(even){transform:none}
+  .join-band{box-shadow:5px 5px 0 #0D140F}
+}
